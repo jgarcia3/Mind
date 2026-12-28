@@ -1,4 +1,4 @@
-# MIND v0.4 · PWA
+# MIND v0.5 · PWA
 Aplicación de entrenamiento mental para concentración, calma y claridad.
 
 ## Publicación en GitHub Pages
@@ -16,3 +16,6 @@ Abre el dominio en Chrome para Android. En el menú selecciona Instalar aplicaci
 El historial se guarda en el navegador de cada dispositivo y no se sincroniza. No se conserva automáticamente el historial de un archivo HTML local o de otro dominio.
 La música e imágenes incorporadas funcionan sin conexión una vez almacenadas. Spotify requiere conexión y puede limitar la reproducción según la cuenta y el navegador. Sus controles son independientes de MIND. Los datos no se envían a GitHub.
 No es una herramienta médica.
+
+## Actualización 0.5
+Sustituye los archivos anteriores conservando el CNAME que GitHub creó. No desinstales la PWA: el historial y los ajustes se mantienen en el mismo dominio y dispositivo. Si todavía aparece la versión anterior, vuelve a abrir con conexión y cierra y abre la aplicación.
