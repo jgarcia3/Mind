@@ -1,4 +1,4 @@
-# MIND v0.7 · PWA
+# MIND v0.8 · PWA
 Aplicación de entrenamiento mental para concentración, calma y claridad.
 
 ## Publicación en GitHub Pages
@@ -13,15 +13,18 @@ Aplicación de entrenamiento mental para concentración, calma y claridad.
 Abre el dominio en Chrome para Android. En el menú selecciona Instalar aplicación o Añadir a pantalla de inicio, si está disponible. Visita MIND una vez con conexión para que se guarden los recursos para uso sin conexión.
 
 ## Privacidad y limitaciones
-El historial se guarda en el navegador de cada dispositivo y no se sincroniza. No se conserva automáticamente el historial de un archivo HTML local o de otro dominio.
-La música e imágenes incorporadas funcionan sin conexión una vez almacenadas. Spotify requiere conexión y puede limitar la reproducción según la cuenta y el navegador. Sus controles son independientes de MIND. Los datos no se envían a GitHub.
+El historial se guarda localmente y, al vincular Mi cuenta, se sincroniza mediante Supabase. Si vienes de un HTML local u otro dominio, exporta la copia allí e impórtala desde Mi cuenta en el dominio publicado.
+La música e imágenes incorporadas funcionan sin conexión una vez almacenadas. Spotify requiere conexión y puede limitar la reproducción según la cuenta y el navegador. Sus controles son independientes de MIND. Los datos no se envían a GitHub. Si activas Mi cuenta, los datos de práctica y preferencias se guardan en la tabla de Supabase asociada a tu usuario.
 No es una herramienta médica.
 
 ## Actualización 0.5
 Sustituye los archivos anteriores conservando el CNAME que GitHub creó. No desinstales la PWA: el historial y los ajustes se mantienen en el mismo dominio y dispositivo. Si todavía aparece la versión anterior, vuelve a abrir con conexión y cierra y abre la aplicación.
 
 ## Actualización 0.6
-Mind Check recomienda una sesión complementaria o permite ajustar la duración del día pendiente de Journey. No altera el itinerario ni borra registros. Mind Sound incluye seis ambientes integrados, más silencio, audio local y Spotify. La selección de audio se mantiene en el dispositivo. Para actualizar, reemplaza los archivos conservando el CNAME.
+Mind Check recomienda una sesión complementaria o permite ajustar la duración del día pendiente de Journey. No altera el itinerario ni borra registros. Mind Sound incluye seis ambientes integrados, más silencio, audio local y Spotify. La selección de audio local se mantiene en el dispositivo; las preferencias de ambientes integrados se sincronizan al vincular la cuenta. Para actualizar, reemplaza los archivos conservando el CNAME.
 
 ## Actualización 0.7
 Aviso de finalización (activado por defecto) con volumen propio y prueba de sonido. Campanadas intermedias automáticas (un toque cada minuto en Atención focalizada y Deep Focus), desactivables o configurables cada 1, 2 o 5 minutos. Comparativa de las siete técnicas con objetivos, anclajes, usos y beneficios orientativos. La guía de uso incluye manual de secciones, posturas, 16 preguntas frecuentes y 20 términos de glosario. Opción de mantener la pantalla encendida durante la práctica si el navegador es compatible. El sistema operativo puede suspender aplicaciones en segundo plano y demorar los avisos. Actualiza conservando el CNAME y sin borrar datos.
+
+## Mi cuenta · Sincronización 0.8
+En https://mind.javiergarias.es/, abre Mi cuenta, escribe tu correo, confirma el enlace y pulsa Vincular y sincronizar. Usa el mismo correo en cada dispositivo. La sincronización emplea la tabla public.mind_sync y permisos RLS configurados en Supabase. Se conservan las sesiones y progreso locales; las preferencias modificadas se combinan por fecha. Funciona sin conexión y reintenta al recuperar Internet. Mantén tu archivo CNAME si ya está en GitHub. No se requieren claves privadas. El HTML local permite práctica y exportación/importación; la autenticación se realiza en el dominio publicado.
