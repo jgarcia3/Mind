@@ -1,4 +1,4 @@
-# MIND v0.6 · PWA
+# MIND v0.7 · PWA
 Aplicación de entrenamiento mental para concentración, calma y claridad.
 
 ## Publicación en GitHub Pages
@@ -22,3 +22,6 @@ Sustituye los archivos anteriores conservando el CNAME que GitHub creó. No desi
 
 ## Actualización 0.6
 Mind Check recomienda una sesión complementaria o permite ajustar la duración del día pendiente de Journey. No altera el itinerario ni borra registros. Mind Sound incluye seis ambientes integrados, más silencio, audio local y Spotify. La selección de audio se mantiene en el dispositivo. Para actualizar, reemplaza los archivos conservando el CNAME.
+
+## Actualización 0.7
+Aviso de finalización (activado por defecto) con volumen propio y prueba de sonido. Campanadas intermedias automáticas (un toque cada minuto en Atención focalizada y Deep Focus), desactivables o configurables cada 1, 2 o 5 minutos. Comparativa de las siete técnicas con objetivos, anclajes, usos y beneficios orientativos. La guía de uso incluye manual de secciones, posturas, 16 preguntas frecuentes y 20 términos de glosario. Opción de mantener la pantalla encendida durante la práctica si el navegador es compatible. El sistema operativo puede suspender aplicaciones en segundo plano y demorar los avisos. Actualiza conservando el CNAME y sin borrar datos.
